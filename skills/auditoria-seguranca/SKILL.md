@@ -176,6 +176,12 @@ Marque cada item: ✅ OK · ⚠️ REVISAR · ❌ VULNERÁVEL · ➖ NÃO SE APL
 - [ ] 32. GitHub Actions: sem `pull_request_target` com código do PR; actions por SHA; `permissions` mínimas
 - [ ] 33. IA: conteúdo externo tratado como dado; ferramenta que grava pede confirmação; tenant da sessão; teto de custo
 
+**Formulários, senha e hospedagem**
+- [ ] 34. Formulário de contato: destino fixo no servidor, anti-spam e sem injeção de cabeçalho de e-mail (quebra de linha em assunto, nome ou remetente)
+- [ ] 35. Só POST (ou PUT, PATCH, DELETE) grava; GET nunca altera dado
+- [ ] 36. Senha inicial ou semente com troca obrigatória no primeiro acesso
+- [ ] 37. Permissões de arquivo e pasta na hospedagem: nada `777`; segredo e banco sem leitura para outros usuários
+
 ## Projetos PHP com painel próprio
 
 Riscos que apareceram em projeto real e não estão em lista nenhuma:

@@ -107,3 +107,16 @@ Liste, e decida por origem: hospedar localmente ou remover.
 
 Essa lista também é o rascunho da CSP — mas só o rascunho. A CSP de verdade sai
 do site rodando, ver `correcoes.md`.
+
+## Formulários, escrita por GET e permissões
+
+```bash
+grep -rn "mail(\|PHPMailer\|addReplyTo\|setFrom" --include="*.php" .
+grep -rnE "\$_(GET|REQUEST)\[" --include="*.php" .      # algum grava ou apaga?
+find . -type f -perm -o+w -o -type d -perm -o+w           # no servidor
+```
+
+- Em e-mail, remova quebras de linha de todo valor do visitante antes de usá-lo
+  no cabeçalho. O destinatário vem da configuração, não do formulário.
+- Anti-spam: campo armadilha e limite por IP no mínimo.
+
