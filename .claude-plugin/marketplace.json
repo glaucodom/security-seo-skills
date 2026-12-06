@@ -1,0 +1,29 @@
+{
+  "name": "security-seo-skills",
+  "owner": {
+    "name": "Glauco"
+  },
+  "metadata": {
+    "description": "Skills do Glauco para agentes de código, em português."
+  },
+  "plugins": [
+    {
+      "name": "auditoria-seguranca",
+      "description": "Auditoria de segurança do código e do app rodando, com veredito antes de publicar.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/auditoria-seguranca"
+      ]
+    },
+    {
+      "name": "seo-geo-glauco",
+      "description": "Auditoria de SEO técnico e GEO, com primeira dobra e desempenho.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/seo-geo-glauco"
+      ]
+    }
+  ]
+}

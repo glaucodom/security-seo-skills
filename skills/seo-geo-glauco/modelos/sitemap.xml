@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- So URLs canonicas, indexaveis e que respondem 200. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://exemplo.com.br/</loc>
+    <lastmod>2026-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://exemplo.com.br/servico-x</loc>
+    <lastmod>2026-01-01</lastmod>
+  </url>
+</urlset>

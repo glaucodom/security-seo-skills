@@ -1,0 +1,29 @@
+<!-- Declare só o que a página mostra. Troque por um subtipo quando existir
+     (Dentist, Restaurant, etc.). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://exemplo.com.br/#negocio",
+  "name": "[Nome]",
+  "url": "https://exemplo.com.br/",
+  "logo": "https://exemplo.com.br/logo.png",
+  "image": "https://exemplo.com.br/og.jpg",
+  "description": "[O que faz, para quem e onde]",
+  "telephone": "+55-00-00000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Rua e número]",
+    "addressLocality": "[Cidade]",
+    "addressRegion": "[UF]",
+    "postalCode": "[CEP]",
+    "addressCountry": "BR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 0, "longitude": 0 },
+  "areaServed": "[Cidade ou região]",
+  "sameAs": [
+    "https://www.instagram.com/[perfil]",
+    "https://www.linkedin.com/company/[perfil]"
+  ]
+}
+</script>

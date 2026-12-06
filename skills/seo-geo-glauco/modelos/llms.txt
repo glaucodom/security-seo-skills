@@ -1,0 +1,16 @@
+# Nome da Empresa
+
+> Uma frase factual: o que faz, para quem e onde atua.
+
+## Páginas principais
+- [Serviço X](https://exemplo.com.br/servico-x): o que entrega e para quem.
+- [Sobre](https://exemplo.com.br/sobre): quem faz, desde quando e onde.
+
+## Fatos-chave
+- Atuação: cidade e região
+- Serviços: lista objetiva
+- O que não fazemos: o que costuma ser confundido
+
+## Contato
+- Site: https://exemplo.com.br
+- E-mail: contato@exemplo.com.br
